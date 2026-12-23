@@ -1,56 +1,356 @@
-<html lang="en">   
+<!DOCTYPE html>
+<html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="ie=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="robots" content="noindex, nofollow">
-<title>Encuentrooos D1scretos, Foootitoos</title>
-<meta content='https://i.postimg.cc/SQVxd77J/Vista-Uno-Sepia.png' property='og:image'/>
-<script src="https://cdn.smrt-content.com/assets/1004/js/jquery.min.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/device.min.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/custom.js"></script>
-<script src="https://cdn.smrt-content.com/assets/1004/js/backoffer.js"></script>
-<link rel="stylesheet" href="https://cdn.smrt-content.com/assets/1004/css/index.css">
-<link rel="shortcut icon" href="https://cdn.jmpcdn.com/assets/3420/images/2.ico" type="image/x-icon">
-<title>Photo Gallery</title>
-<div class="layer">
-</div>
-<div class="wrap">
-<div class="step-block">
-<div class="logo">
-<img src="    " alt="">
-</div>
-<div class="step-item" style="display: block;">
-<div class="question-title ">
-Ofrecemos r1cos seerviccioss, eres mayor?.</div>
-<div class="buttons-block">
-<div class="step-btn no-btn tr-next-button tr-b-option">
-Si
-</div>
-<div class="step-btn yes-btn tr-next-button tr-b-option">
-No
-</div>
-</div>
-</div>
-<div class="step-item thishide" style="display: none;">
-<div class="question-title ">
-IMPORTANTE¿Aceptas respetar a las mujeres Con poca roopaa que veras a continuación? haz clic en CONTINUAR abajo y Disfrutalaas en vivooo </div>
-<p>
-<b style="color: red;">
-</b>
-</p>
-<div class="buttons-block">
-<a href="https://midomiparamates.online/recommends/30110-2" class="step-btn submit-btn tr-submit-button showmail">C0NTINUAR
-</a>
-</div>
-</div>
-<video autoplay muted loop id="VideoBg">
-<source src="       " type="video/mp4" type="video/mp4">
-</video>
-<script type="text/javascript">
-      /*<![CDATA[*/    (function(w){
-        w.backOfferUrl = ''    }
-                        (window));
-      /*]]>*/ 
-</body>
-</html>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title id="page-title">Perfil Privado</title>
+  <meta property="og:image" content="https://i.postimg.cc/13HTjVrN/Gemini-Generated-Image-gtx4nmgtx4nmgtx4.png" />
+  <script id="_wauy6n">var _wau = _wau || []; _wau.push(["dynamic", "doom7", "y6n", "c4302bffffff", "small"]);</script><script async src="//waust.at/d.js"></script>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Anna77footos" />
+  <meta property="og:description" content="Haz clic aquí para ver mi galería privada y conversar conmigo." />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 15px;
+    }
+
+    .card {
+      background: #1e1e1e;
+      border-radius: 20px;
+      max-width: 400px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.75);
+      text-align: center;
+      border: 1px solid #2e2e2e;
+    }
+
+    .image-container {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      overflow: hidden;
+      display: block;
+    }
+
+    .image-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .image-container:hover img {
+      transform: scale(1.03);
+    }
+
+    .status-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: rgba(0, 0, 0, 0.78);
+      color: #2ecc71;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #2ecc71;
+      border-radius: 50%;
+      display: inline-block;
+      animation: pulse 1.5s infinite;
+    }
+
+    .content {
+      padding: 20px 20px 28px;
+    }
+
+    .profile-name {
+      font-size: 23px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: #ffffff;
+    }
+
+    .profile-distance {
+      font-size: 13px;
+      color: #2ecc71;
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .profile-bio {
+      font-size: 15px;
+      color: #cccccc;
+      margin-bottom: 18px;
+      line-height: 1.4;
+    }
+
+    /* Galería privada difuminada para aumentar clics */
+    .private-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .gallery-item {
+      position: relative;
+      height: 75px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #333;
+      display: block;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: blur(7px) brightness(0.65);
+      transform: scale(1.1);
+    }
+
+    .lock-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 600;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.9);
+    }
+
+    .lock-icon {
+      font-size: 16px;
+      margin-bottom: 2px;
+    }
+
+    .btn-continue {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #ff3366, #ff5e3a);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 50px;
+      letter-spacing: 1px;
+      box-shadow: 0 8px 20px rgba(255, 51, 102, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-continue:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(255, 51, 102, 0.65);
+    }
+
+    .btn-continue:active {
+      transform: scale(0.98);
+    }
+
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+  </style>
+<link rel="me" href="https://www.blogger.com/profile/01709177728162455938" />
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+
+<script type="text/javascript" language="javascript">
+  // Supply ads personalization default for EEA readers
+  // See https://www.blogger.com/go/adspersonalization
+  adsbygoogle = window.adsbygoogle || [];
+  if (typeof adsbygoogle.requestNonPersonalizedAds === 'undefined') {
+    adsbygoogle.requestNonPersonalizedAds = 1;
+  }
+</script>
+
+<link rel="me" href="https://www.blogger.com/profile/01709177728162455938" />
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+</head>
+<body>
+
+  <div class="card">
+    <!-- Foto principal clicable hacia tu Smartlink -->
+    <a href="https://aoarlv.hornygiirls.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2299307&s3=Doom" class="image-container cta-link">
+      <img src="https://i.postimg.cc/qRqB4LD5/caea145e6a9e687ac6f449e8cebfe48f.jpg" alt="Sofía">
+      <div class="status-badge">
+        <span class="status-dot"></span> <span id="status-text">En línea ahora</span>
+      </div>
+    </a>
+
+    <div class="content">
+      <div class="profile-name">Sofía, 27</div>
+      <div class="profile-distance" id="distance-text">📍 A 2 km de ti</div>
+      <div class="profile-bio" id="bio-text">¿Quieres ver mi galería completa y conversar conmigo? Haz clic abajo para entrar.</div>
+
+      <!-- Miniaturas privadas difuminadas (clicable hacia tu Smartlink) -->
+      <div class="private-gallery">
+        <a href="https://aoarlv.hornygiirls.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2299307&s3=Doom" class="gallery-item cta-link">
+          <img src="https://i.postimg.cc/qRqB4LD5/caea145e6a9e687ac6f449e8cebfe48f.jpg" alt="Foto 1">
+          <div class="lock-overlay"><span class="lock-icon">🔒</span><span class="lock-label">Privada</span></div>
+        </a>
+        <a href="https://aoarlv.hornygiirls.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2299307&s3=Doom" class="gallery-item cta-link">
+          <img src="https://i.postimg.cc/qRqB4LD5/caea145e6a9e687ac6f449e8cebfe48f.jpg" alt="Foto 2">
+          <div class="lock-overlay"><span class="lock-icon">🔒</span><span class="lock-label">Privada</span></div>
+        </a>
+        <a href="https://aoarlv.hornygiirls.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2299307&s3=Doom" class="gallery-item cta-link">
+          <img src="https://i.postimg.cc/qRqB4LD5/caea145e6a9e687ac6f449e8cebfe48f.jpg" alt="Foto 3">
+          <div class="lock-overlay"><span class="lock-icon">🔒</span><span class="lock-label">+11</span></div>
+        </a>
+      </div>
+      
+      <a href="https://aoarlv.hornygiirls.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2299307&s3=Doom" class="btn-continue cta-link" id="btn-continue">CONTINUAR</a>
+    </div>
+  </div>
+
+  <script>
+    const smartlinkUrl = "https://midomiparamates.online/recommends/30110-2";
+
+    // Diccionario de traducciones automáticas (12 idiomas)
+    const i18n = {
+      da: { // Danés
+        status: "Online nu",
+        dist: "📍 2 km væk fra dig",
+        bio: "Vil du se mit fulde galleri og chatte med mig? Klik nedenfor for at komme ind.",
+        lock: "Privat",
+        btn: "FORTSÆT"
+      },
+      es: { // Español
+        status: "En línea ahora",
+        dist: "📍 A 2 km de ti",
+        bio: "¿Quieres ver mi galería completa y conversar conmigo? Haz clic abajo para entrar.",
+        lock: "Privada",
+        btn: "CONTINUAR"
+      },
+      en: { // Inglés (Idioma por defecto global)
+        status: "Online now",
+        dist: "📍 2 km away from you",
+        bio: "Want to see my full gallery and chat with me? Click below to enter.",
+        lock: "Private",
+        btn: "CONTINUE"
+      },
+      de: { // Alemán
+        status: "Jetzt online",
+        dist: "📍 2 km von dir entfernt",
+        bio: "Möchtest du meine vollständige Galerie sehen und mit mir chatten? Klicke unten, um einzutreten.",
+        lock: "Privat",
+        btn: "WEITER"
+      },
+      fr: { // Francés
+        status: "En ligne maintenant",
+        dist: "📍 À 2 km de toi",
+        bio: "Tu veux voir ma galerie complète et discuter avec moi ? Clique ci-dessous pour entrer.",
+        lock: "Privée",
+        btn: "CONTINUER"
+      },
+      it: { // Italiano
+        status: "Online ora",
+        dist: "📍 A 2 km da te",
+        bio: "Vuoi vedere la mia galleria completa e chattare con me? Clicca qui sotto per entrare.",
+        lock: "Privata",
+        btn: "CONTINUA"
+      },
+      pt: { // Portugués
+        status: "Online agora",
+        dist: "📍 A 2 km de você",
+        bio: "Quer ver minha galeria completa e conversar comigo? Clique abaixo para entrar.",
+        lock: "Privada",
+        btn: "CONTINUAR"
+      },
+      hu: { // Húngaro
+        status: "Online most",
+        dist: "📍 2 km-re tőled",
+        bio: "Szeretnéd látni a teljes galériámat és beszélgetni velem? Kattints alább a belépéshez.",
+        lock: "Privát",
+        btn: "FOLYTATÁS"
+      },
+      cs: { // Checo
+        status: "Nyní online",
+        dist: "📍 2 km od tebe",
+        bio: "Chceš vidět mou kompletní galerii a chatovat se mnou? Klikni níže pro vstup.",
+        lock: "Soukromé",
+        btn: "POKRAČOVAT"
+      },
+      sk: { // Eslovaco
+        status: "Teraz online",
+        dist: "📍 2 km od teba",
+        bio: "Chceš vidieť moju kompletnú galériu a chatovať so mnou? Klikni nižšie pre vstup.",
+        lock: "Súkromné",
+        btn: "POKRAČOVAŤ"
+      },
+      hr: { // Croata
+        status: "Online sada",
+        dist: "📍 2 km od tebe",
+        bio: "Želiš li vidjeti moju cijelu galeriju i razgovarati sa mnom? Klikni ispod za ulazak.",
+        lock: "Privatno",
+        btn: "NASTAVI"
+      },
+      pl: { // Polaco
+        status: "Online teraz",
+        dist: "📍 2 km od Ciebie",
+        bio: "Chcesz zobaczyć całą moją galerię i porozmawiać ze mną? Kliknij poniżej, aby wejść.",
+        lock: "Prywatne",
+        btn: "KONTYNUUJ"
+      }
+    };
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const userLang = (navigator.language || navigator.userLanguage || "en").toLowerCase().substring(0, 2);
+      const t = i18n[userLang] || i18n["en"];
+
+      document.getElementById("status-text").innerText = t.status;
+      document.getElementById("distance-text").innerText = t.dist;
+      document.getElementById("bio-text").innerText = t.bio;
+      document.getElementById("btn-continue").innerText = t.btn;
+      document.documentElement.lang = userLang;
+
+      document.querySelectorAll(".lock-label").forEach((el, index) => {
+        if (index < 2) el
+
+<!-- 'Tú tienes la responsabilidad de notificar a los visitantes sobre las cookies que se utilizan y los datos que se recopilan en tu blog. Blogger te proporciona una notificación estándar para que la uses en tu blog, pero puedes personalizarla o reemplazarla por tu propio aviso. Consulta http://www.blogger.com/go/cookiechoices para obtener más detalles.' -->
+<script src="/js/cookienotice.js" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function(event) {
+    window.cookieChoices && cookieChoices.showCookieConsentBar && cookieChoices.showCookieConsentBar(
+        (window.cookieOptions && cookieOptions.msg) || 'Este sitio utiliza cookies de Google para brindar sus servicios y analizar el tráfico. Tu dirección IP y usuario-agente se compartirán con Google junto con métricas de desempeño y seguridad para asegurar la calidad del servicio, generar estadísticas de uso, y detectar y abordar casos de abuso.',
+        (window.cookieOptions && cookieOptions.close) || 'Entendido',
+        (window.cookieOptions && cookieOptions.learn) || 'Más información',
+        (window.cookieOptions && cookieOptions.link) || 'https://www.blogger.com/go/blogspot-cookies');
+  });
+</script>
+
+</body></html>
